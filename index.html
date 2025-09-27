@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRM Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="logo">CRMHUB</div>
+        <nav class="menu">
+          <ul>
+            <li><a href="#" class="active">Dashboard</a></li>
+            <li><a href="#">Homepage</a></li>
+            <li><a href="#">Sales Analytics</a></li>
+            <li><a href="#">Sales Manager</a></li>
+            <li><a href="#">Accounts</a></li>
+            <li><a href="#">Contacts</a></li>
+            <li><a href="#">Leads</a></li>
+            <li><a href="#">Calendar</a></li>
+            <li><a href="#">Cases</a></li>
+            <li><a href="#">Activities</a></li>
+            <li><a href="#">Users</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <main class="content">
+        <header class="topbar">
+          <input type="search" placeholder="Search" />
+          <div class="user">
+            <img src="images/cm_passport_4x4.jpg" alt="User Avatar" />
+            <span>Uziel Renta</span>
+          </div>
+        </header>
+        <section class="accounts">
+          <div class="header">
+            <h1>Accounts</h1>
+            <button class="btn-create">+ Create Account</button>
+          </div>
+          <div class="accounts-principal">
+            <section class="controls">
+              <!-- Input pour rechercher -->
+              <input type="text" class="input-search" placeholder="Search" />
+
+              <!-- Filtre par type -->
+              <div class="controls-filter">
+                <select name="filter" id="filter">
+                  <option value="">Filter</option>
+                  <option value="customer">Customer</option>
+                  <option value="partner">Partner</option>
+                  <option value="investor">Investor</option>
+                </select>
+
+                <select name="sort" id="sort">
+                  <option value="">Sort</option>
+                  <option value="name-asc">Name (A-Z)</option>
+                  <option value="name-desc">Name (Z-A)</option>
+                  <option value="type">Type</option>
+                </select>
+              </div>
+            </section>
+            <table class="accounts-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Name</th>
+                  <th>Website</th>
+                  <th>Industry</th>
+                  <th>Country</th>
+                  <th>Type</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>01</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 1"
+                      class="profile-picture"
+                    />
+                    Miles, Esther
+                  </td>
+                  <td>www.winsprohospital.biz.fr</td>
+                  <td>Developer</td>
+                  <td>Curaçao</td>
+                  <td><span class="tag customer">Customer</span></td>
+                  <td class="troisPoint">...</td>
+                </tr>
+                <tr>
+                  <td>02</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 2"
+                      class="profile-picture"
+                    />
+                    John Doe
+                  </td>
+                  <td>www.example.com</td>
+                  <td>Manager</td>
+                  <td>USA</td>
+                  <td><span class="tag partner">Partner</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+                  <td>03</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 3"
+                      class="profile-picture"
+                    />
+                    Jane Smith
+                  </td>
+                  <td>www.companysite.com</td>
+                  <td>Designer</td>
+                  <td>France</td>
+                  <td><span class="tag investor">Investor</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+                  <td>04</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 3"
+                      class="profile-picture"
+                    />
+                    Jane Smith
+                  </td>
+                  <td>www.companysite.com</td>
+                  <td>Designer</td>
+                  <td>France</td>
+                  <td><span class="tag customer">Customer</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+                  <td>05</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 3"
+                      class="profile-picture"
+                    />
+                    Jane Smith
+                  </td>
+                  <td>www.companysite.com</td>
+                  <td>Designer</td>
+                  <td>France</td>
+                  <td><span class="tag partner">Partner</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+                  <td>06</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 3"
+                      class="profile-picture"
+                    />
+                    Jane Smith
+                  </td>
+                  <td>www.companysite.com</td>
+                  <td>Designer</td>
+                  <td>France</td>
+                  <td><span class="tag investor">Investor</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+                  <td>07</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 3"
+                      class="profile-picture"
+                    />
+                    Jane Smith
+                  </td>
+                  <td>www.companysite.com</td>
+                  <td>Designer</td>
+                  <td>France</td>
+                  <td><span class="tag partner">Partner</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+                  <td>08</td>
+                  <td class="name-cell">
+                    <img
+                      src="images/cm_passport_4x4.jpg"
+                      alt="Profile 3"
+                      class="profile-picture"
+                    />
+                    Jane Smith
+                  </td>
+                  <td>www.companysite.com</td>
+                  <td>Designer</td>
+                  <td>France</td>
+                  <td><span class="tag investor">Investor</span></td>
+                  <td>...</td>
+                </tr>
+                <tr>
+              </tbody>
+            </table>
+           <div class="pagination">
+            <div class="pagin">
+              <span>02 page of 21</span>
+            </div>
+            <div class="pagina">
+              <button class="prev">&lt;</button>
+              <span class="span1">01</span>
+              <span class="span2">02</span>
+              <span class="span1">01</span>
+              <span class="span1">...</span>
+              <span class="span1">21</span>
+              <button class="next">&gt;</button>
+            </div>
+           </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
